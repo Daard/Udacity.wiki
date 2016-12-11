@@ -20,6 +20,7 @@ There are a [multitude of issues to consider](https://www.quora.com/What-are-the
 (or try grid_obj.cv_results_ in sklearn 0.18)
 
 `from IPython.display import display
+
 display(pd.DataFrame(grid_obj.grid_scores_))`
 
 There you'll see that the grid search is performing a stratified K-Fold cross val with 3 folds as the default. If you want to play with this setting for the grid search, you can set the cv parameter on the grid_obj variable.
