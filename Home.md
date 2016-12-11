@@ -24,7 +24,7 @@ There are a [multitude of issues to consider](https://www.quora.com/What-are-the
 
 There you'll see that the grid search is performing a stratified K-Fold cross val with 3 folds as the default. If you want to play with this setting for the grid search, you can set the cv parameter on the grid_obj variable.
 
-2) An interesting idea to experiment with is visualizing the results of a grid search. For example, with SVM tuning you could produce a heatmap of grid scores (below uses seaborn)...
+2) An interesting idea to experiment with is [visualizing the results of a grid search](http://blog.districtdatalabs.com/visual-diagnostics-for-more-informed-machine-learning-part-3). For example, with SVM tuning you could produce a heatmap of grid scores (below uses [seaborn](http://seaborn.pydata.org//examples/heatmap_annotation.html))...
 
 ![grid visualization](https://udacity-github-sync-content.s3.amazonaws.com/_imgs/15447/1465569700/gridscores_heatmap.png)
 
