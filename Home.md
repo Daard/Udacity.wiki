@@ -1,5 +1,22 @@
+# Simple explonations
+
 [algorithms in plain english ](https://rayli.net/blog/data/top-10-data-mining-algorithms-in-plain-english)
 
 [decision trees](https://algobeans.com/2016/07/27/decision-trees-tutorial/)
 
+# Preparing data
+
+[8 Tactics to Combat Imbalanced Classes in Your Machine Learning Dataset](http://machinelearningmastery.com/tactics-to-combat-imbalanced-classes-in-your-machine-learning-dataset/)
+
 [scaling](http://machinelearningmastery.com/rescaling-data-for-machine-learning-in-python-with-scikit-learn/)
+
+# Selecting model
+
+There are a [multitude of issues to consider](https://www.quora.com/What-are-the-advantages-of-different-classification-algorithms) in choosing [the best machine learning algorithm](https://sebastianraschka.com/faq/docs/best-ml-algo.html) for your problem, and it's not always easy to know which model to use — with [model selection](https://sebastianraschka.com/faq/docs/model-selection-in-datascience.html) it's often a good idea to try out simpler methods like Logistic Regression as a benchmark, and then move on to other approaches such as SVM, Decision Trees, and Ensemble methods.
+
+# Resources
+
+[list of data science resources from the kaggle blog.](http://blog.kaggle.com/2016/09/13/what-were-reading-data-science-resources/)
+
+
+
