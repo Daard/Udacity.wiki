@@ -32,5 +32,17 @@ There you'll see that the grid search is performing a stratified K-Fold cross va
 
 [list of data science resources from the kaggle blog.](http://blog.kaggle.com/2016/09/13/what-were-reading-data-science-resources/)
 
+# Clustering
+http://home.deib.polimi.it/matteucc/Clustering/tutorial_html/mixture.html
+http://www.nickgillian.com/wiki/pmwiki.php/GRT/GMMClassifier
+http://playwidtech.blogspot.hk/2013/02/k-means-clustering-advantages-and.html
+http://www.improvedoutcomes.com/docs/WebSiteDocs/Clustering/K-Means_Clustering_Overview.htm
+http://stats.stackexchange.com/questions/133656/how-to-understand-the-drawbacks-of-k-means
+http://www.r-bloggers.com/k-means-clustering-is-not-a-free-lunch/
+http://www.r-bloggers.com/pca-and-k-means-clustering-of-delta-aircraft/
+https://shapeofdata.wordpress.com/2013/07/30/k-means/
+http://mlg.eng.cam.ac.uk/tutorials/06/cb.pdf
+https://www.quora.com/What-is-the-difference-between-K-means-and-the-mixture-model-of-Gaussian
+
 
 
